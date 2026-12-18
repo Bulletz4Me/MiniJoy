@@ -18,8 +18,9 @@ MiniJoy runs entirely on the server. Players don't download anything, so it cost
 ## Install
 
 1. Stop your BeamMP server.
-2. Copy the `Resources` folder from this repo into your server folder (the one with `ServerConfig.toml`). MiniJoy goes in `Resources/Server/MiniJoy`.
-3. Start the server. The MiniJoy banner shows in the console.
+2. Download **`MiniJoy-v0.3.8.zip`** from the [latest release](https://github.com/Bulletz4Me/MiniJoy/releases/latest).
+3. Unzip it and copy the `Resources` folder into your server folder (the one with `ServerConfig.toml`). MiniJoy goes in `Resources/Server/MiniJoy`.
+4. Start the server. The MiniJoy banner shows in the console.
 
 MiniJoy restarts the server to change maps, so your host needs to restart it automatically after it stops. Most panels do this by default.
 
