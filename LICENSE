@@ -4,15 +4,15 @@ MiniJoy is licensed under the PolyForm Strict License 1.0.0, below.
 
 ADDITIONAL PERMISSION FROM THE LICENSOR
 Anyone using MiniJoy on a server may edit the settings and data files
-that MiniJoy uses in Resources/Server/MiniJoy (maps.txt, mini_admins.txt
-and bans.txt), including the versions of those files that MiniJoy creates
+that MiniJoy uses in Resources/Server/MiniJoy (maps.txt, settings.txt,
+mini_admins.txt and bans.txt), including the versions of those files that MiniJoy creates
 or updates itself. Editing those files is not "making changes or new works
 based on the software". This permission does not cover main.lua or any
 other part of MiniJoy.
 
 IN PLAIN WORDS (the license text below is what counts)
 - You may use MiniJoy on your server for free, and set it up with your
-  own maps, admins and bans.
+  own maps, settings, admins and bans.
 - You may not sell MiniJoy, use it for commercial purposes, share or
   re-upload copies of it, or change its code.
 - Download MiniJoy only from https://github.com/Bulletz4Me/MiniJoy

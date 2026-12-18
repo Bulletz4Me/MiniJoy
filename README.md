@@ -9,6 +9,7 @@ MiniJoy runs entirely on the server. Players don't download anything, so it cost
 - **Map voting:** players type `/vmap <number>`, and the map changes once a majority agrees
 - **Bans that stick:** bans are tied to the player's BeamMP ID, so renaming doesn't get around them
 - **Ban-evasion alerts:** online admins get told in chat when a banned player tries to rejoin under a new name
+- **Guest blocking:** players without a BeamMP account are turned away (can be switched off)
 - **Admin tools in game chat:** force a map, cancel a change, kick, ban, unban, and check server status
 - **Simple map list:** add maps to `maps.txt`, no code editing needed, and reload it without a restart
 - **Outdated map tracking:** set your BeamNG game version, and maps tagged for an older version get flagged
@@ -74,6 +75,21 @@ MiniJoy changes maps by editing the `Map` line in `ServerConfig.toml` and restar
 - The text in brackets sets the map's status colour in the console: `Fixed` or `working` is green, `untested` is yellow, `broken` is red.
 - Set `Game version = 0.41` near the top of `maps.txt` to your BeamNG version. Maps tagged with an older version, like `(V0.39 Fixed)`, show as outdated until you re-test them and update their tag.
 
+## Settings
+
+`Resources/Server/MiniJoy/settings.txt` is created on first start:
+
+```
+Allow guests = no
+```
+
+- `no` (default): players without a BeamMP account are turned away with a message asking them to sign in. Recommended, because bans can't stick to guests (they have no BeamMP ID).
+- `yes`: anyone can join.
+
+After editing, type `/reloadmaps` in game (admins) or `mj reloadmaps` in the console. No restart needed.
+
+> BeamMP also has its own `AllowGuests` setting in `ServerConfig.toml`. The two work together: guests only get in if **both** allow them, so turning either one off is enough.
+
 ## Make yourself admin
 
 While you're online, type this in the **server console**:
@@ -106,7 +122,7 @@ Then type `/modhelp` in game to see the admin commands. Admins are saved with th
 | `/ban <name> [reason]` | Ban a player |
 | `/unban <name or ID>` | Remove a ban |
 | `/bans` | List the bans |
-| `/reloadmaps` | Reload `maps.txt` after editing it |
+| `/reloadmaps` | Reload `maps.txt` and `settings.txt` after editing them |
 
 ### Server console
 
@@ -129,6 +145,7 @@ All in `Resources/Server/MiniJoy/`:
 |---|---|
 | `main.lua` | The mod itself |
 | `maps.txt` | Your map list and game version |
+| `settings.txt` | Server settings, like allowing guests (created automatically) |
 | `mini_admins.txt` | Admins (created automatically) |
 | `bans.txt` | Bans (created automatically) |
 
@@ -137,7 +154,7 @@ All in `Resources/Server/MiniJoy/`:
 MiniJoy is licensed under the [PolyForm Strict License 1.0.0](LICENSE), with an extra permission to edit its settings files. In short:
 
 - ✅ Use MiniJoy on your server for free
-- ✅ Edit `maps.txt`, `mini_admins.txt` and `bans.txt` to set it up
+- ✅ Edit `maps.txt`, `settings.txt`, `mini_admins.txt` and `bans.txt` to set it up
 - ❌ Sell it or use it for commercial purposes
 - ❌ Share or re-upload copies of it (download it from this repo)
 - ❌ Change its code
