@@ -103,3 +103,7 @@ All in `Resources/Server/MiniJoy/`:
 | `maps.txt` | Your map list and game version |
 | `mini_admins.txt` | Admins (created automatically) |
 | `bans.txt` | Bans (created automatically) |
+
+## License
+
+MiniJoy is released under the [MIT License](LICENSE). You're free to use it on your server, change it and share it, as long as you keep the copyright notice and license text.
