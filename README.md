@@ -134,4 +134,12 @@ All in `Resources/Server/MiniJoy/`:
 
 ## License
 
-MiniJoy is released under the [MIT License](LICENSE). You're free to use it on your server, change it and share it, as long as you keep the copyright notice and license text.
+MiniJoy is licensed under the [PolyForm Strict License 1.0.0](LICENSE), with an extra permission to edit its settings files. In short:
+
+- ✅ Use MiniJoy on your server for free
+- ✅ Edit `maps.txt`, `mini_admins.txt` and `bans.txt` to set it up
+- ❌ Sell it or use it for commercial purposes
+- ❌ Share or re-upload copies of it (download it from this repo)
+- ❌ Change its code
+
+The [LICENSE](LICENSE) file has the full terms. For anything else, ask the author.
