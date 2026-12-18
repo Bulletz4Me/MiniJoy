@@ -15,6 +15,33 @@ MiniJoy runs entirely on the server. Players don't download anything, so it cost
 - **Safe map changes:** every file is checked before anything is touched, so a failed change leaves the server as it was
 - **Console control panel:** status, maps, players, bans and admins in tidy tables
 
+## Screenshots
+
+**Startup health check:** shows at a glance that everything loaded
+
+![Startup banner](screenshots/startup.png)
+
+**`mj maps`:** every map with its status, outdated maps flagged, and live votes
+
+![Map list](screenshots/maps.png)
+
+**`mj status`:** vote progress and countdown
+
+![Status](screenshots/status.png)
+
+<details>
+<summary>More screenshots</summary>
+
+**`mj help`:** the control panel
+
+![Help](screenshots/help.png)
+
+**`mj players`:** who's online, with roles and votes
+
+![Players](screenshots/players.png)
+
+</details>
+
 ## Install
 
 1. Stop your BeamMP server.
