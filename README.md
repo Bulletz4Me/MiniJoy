@@ -62,7 +62,7 @@ MiniJoy changes maps by editing the `Map` line in `ServerConfig.toml` and restar
 
 ## Adding maps
 
-1. Put each modded map's zip in `Resources/Maps`.
+1. Put each modded map's zip in `Resources/Maps`. MiniJoy creates this folder on first start if it's missing.
 2. Add one line per map to `Resources/Server/MiniJoy/maps.txt`:
    ```
    Name (0.41 Fixed) | /levels/<folder>/info.json | MapFile.zip
