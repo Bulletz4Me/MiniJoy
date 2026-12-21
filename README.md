@@ -14,7 +14,7 @@ MiniJoy runs entirely on the server. Players don't download anything, so it cost
 - **Simple map list:** add maps to `maps.txt`, no code editing needed, and reload it without a restart
 - **Outdated map tracking:** set your BeamNG game version, and maps tagged for an older version get flagged
 - **Safe map changes:** every file is checked before anything is touched, so a failed change leaves the server as it was
-- **Console control panel:** status, maps, players, bans and admins in tidy tables
+- **Console control panel:** status, maps, players, bans and admins in tidy tables, with a plain-text style for the Windows CMD window
 
 ## Screenshots
 
@@ -41,12 +41,16 @@ MiniJoy runs entirely on the server. Players don't download anything, so it cost
 
 ![Players](screenshots/players.png)
 
+**Simple console style:** the startup banner with `Console style = simple`, for the Windows CMD window
+
+![Simple style](screenshots/startup-simple.png)
+
 </details>
 
 ## Install
 
 1. Stop your BeamMP server.
-2. Download **`MiniJoy-v0.3.9.zip`** from the [latest release](https://github.com/Bulletz4Me/MiniJoy/releases/latest).
+2. Download **`MiniJoy-v0.4.0.zip`** from the [latest release](https://github.com/Bulletz4Me/MiniJoy/releases/latest).
 3. Unzip it and copy the `Resources` folder into your server folder (the one with `ServerConfig.toml`). MiniJoy goes in `Resources/Server/MiniJoy`.
 4. Start the server. The MiniJoy banner shows in the console.
 
@@ -81,10 +85,16 @@ MiniJoy changes maps by editing the `Map` line in `ServerConfig.toml` and restar
 
 ```
 Allow guests = no
+Console style = fancy
 ```
 
+**Allow guests**
 - `no` (default): players without a BeamMP account are turned away with a message asking them to sign in. Recommended, because bans can't stick to guests (they have no BeamMP ID).
 - `yes`: anyone can join.
+
+**Console style**
+- `fancy` (default): boxes, the block logo and colours. Best in Windows Terminal, Linux and most hosting panels.
+- `simple`: plain text with no special characters or colours. Use this if you run the server in the old Windows **Command Prompt (CMD)** window, or your console shows boxes as `?` or junk like `←[93m`. (`windows` and `cmd` work too.)
 
 After editing, type `/reloadmaps` in game (admins) or `mj reloadmaps` in the console. No restart needed.
 
