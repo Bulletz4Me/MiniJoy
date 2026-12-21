@@ -93,8 +93,8 @@ Console style = fancy
 - `yes`: anyone can join.
 
 **Console style**
-- `fancy` (default): boxes, the block logo and colours. Best in Windows Terminal, Linux and most hosting panels.
-- `simple`: plain text with no special characters or colours. Use this if you run the server in the old Windows **Command Prompt (CMD)** window, or your console shows boxes as `?` or junk like `←[93m`. (`windows` and `cmd` work too.)
+- `fancy` (default): boxes, the block logo and colours. Best in Linux and most hosting panels.
+- `simple`: plain text with no special characters or colours. Use this if you run the server in the old Windows **Command Prompt (CMD)** window or windows in general, or your console shows boxes as `?` or junk like `←[93m`. (`windows` and `cmd` work too.)
 
 After editing, type `/reloadmaps` in game (admins) or `mj reloadmaps` in the console. No restart needed.
 
