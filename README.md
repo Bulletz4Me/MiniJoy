@@ -99,6 +99,8 @@ Console style = auto
 
 After editing, type `/reloadmaps` in game (admins) or `mj reloadmaps` in the console. No restart needed.
 
+**Updating MiniJoy keeps your settings.** When a new version adds options, MiniJoy adds them to your `settings.txt` with their defaults and refreshes the notes, but never changes a value you've already set.
+
 > BeamMP also has its own `AllowGuests` setting in `ServerConfig.toml`. The two work together: guests only get in if **both** allow them, so turning either one off is enough.
 
 ## Make yourself admin
