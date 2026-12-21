@@ -14,7 +14,7 @@ MiniJoy runs entirely on the server. Players don't download anything, so it cost
 - **Simple map list:** add maps to `maps.txt`, no code editing needed, and reload it without a restart
 - **Outdated map tracking:** set your BeamNG game version, and maps tagged for an older version get flagged
 - **Safe map changes:** every file is checked before anything is touched, so a failed change leaves the server as it was
-- **Console control panel:** status, maps, players, bans and admins in tidy tables, with a plain-text style for the Windows CMD window
+- **Console control panel:** status, maps, players, bans and admins in tidy tables, with a plain-text style picked automatically on Windows servers
 
 ## Screenshots
 
@@ -41,7 +41,7 @@ MiniJoy runs entirely on the server. Players don't download anything, so it cost
 
 ![Players](screenshots/players.png)
 
-**Simple console style:** the startup banner with `Console style = simple`, for the Windows CMD window
+**Windows console style:** the startup banner on a Windows server (plain text for the CMD window)
 
 ![Simple style](screenshots/startup-simple.png)
 
@@ -85,7 +85,7 @@ MiniJoy changes maps by editing the `Map` line in `ServerConfig.toml` and restar
 
 ```
 Allow guests = no
-Console style = fancy
+Console style = auto
 ```
 
 **Allow guests**
@@ -93,8 +93,9 @@ Console style = fancy
 - `yes`: anyone can join.
 
 **Console style**
-- `fancy` (default): boxes, the block logo and colours. Best in Linux and most hosting panels.
-- `simple`: plain text with no special characters or colours. Use this if you run the server in the old Windows **Command Prompt (CMD)** window or windows in general, or your console shows boxes as `?` or junk like `←[93m`. (`windows` and `cmd` work too.)
+- `auto` (default): picks for you. The Windows style on a Windows server, the Linux style everywhere else.
+- `linux`: boxes, the block logo and colours. For Linux servers and hosting panels like Pterodactyl.
+- `windows`: plain text with no special characters or colours. For servers running on Windows, where the Command Prompt (CMD) window shows boxes as `?` or junk like `←[93m`.
 
 After editing, type `/reloadmaps` in game (admins) or `mj reloadmaps` in the console. No restart needed.
 
