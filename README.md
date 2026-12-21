@@ -10,7 +10,7 @@ MiniJoy runs entirely on the server. Players don't download anything, so it cost
 - **Bans that stick:** bans are tied to the player's BeamMP ID, so renaming doesn't get around them
 - **Ban-evasion alerts:** online admins get told in chat when a banned player tries to rejoin under a new name
 - **Guest blocking:** players without a BeamMP account are turned away (can be switched off)
-- **Admin tools in game chat:** force a map, cancel a change, kick, ban, unban, and check server status
+- **Admin tools in game chat:** force a map (with your own 0-60s countdown), cancel a change, kick, ban, unban, and check server status
 - **Simple map list:** add maps to `maps.txt`, no code editing needed, and reload it without a restart
 - **Outdated map tracking:** set your BeamNG game version, and maps tagged for an older version get flagged
 - **Safe map changes:** every file is checked before anything is touched, so a failed change leaves the server as it was
@@ -46,7 +46,7 @@ MiniJoy runs entirely on the server. Players don't download anything, so it cost
 ## Install
 
 1. Stop your BeamMP server.
-2. Download **`MiniJoy-v0.3.8.zip`** from the [latest release](https://github.com/Bulletz4Me/MiniJoy/releases/latest).
+2. Download **`MiniJoy-v0.3.9.zip`** from the [latest release](https://github.com/Bulletz4Me/MiniJoy/releases/latest).
 3. Unzip it and copy the `Resources` folder into your server folder (the one with `ServerConfig.toml`). MiniJoy goes in `Resources/Server/MiniJoy`.
 4. Start the server. The MiniJoy banner shows in the console.
 
@@ -116,7 +116,7 @@ Then type `/modhelp` in game to see the admin commands. Admins are saved with th
 |---|---|
 | `/modhelp` | List the admin commands |
 | `/status` | Current map, votes, countdown and admins online |
-| `/forcemap <number>` | Change to a map (60-second countdown) |
+| `/forcemap <number> [seconds]` | Change to a map. Countdown is 0-60 seconds (default 60, `0` = right away) |
 | `/cancel` | Cancel any map change, or clear all votes |
 | `/kick <name> [reason]` | Kick a player |
 | `/ban <name> [reason]` | Ban a player |
